@@ -44,6 +44,7 @@ body {
 .page-footer {
     position: relative;
     z-index: 1;
+    box-sizing: border-box;
     width: min(100%, 760px);
     margin: auto auto 0;
     padding: 16px 16px 10px;
