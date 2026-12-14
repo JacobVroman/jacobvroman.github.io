@@ -47,15 +47,6 @@
     width: 100%;
 }
 
-.games-page-footer {
-    width: min(100%, 760px);
-    margin: auto auto 0;
-    padding: 16px 16px 10px;
-    color: #c9c9c9;
-    font-size: 0.85rem;
-    text-align: center;
-}
-
 .games-heading {
     margin: 32px 0 26px;
 }

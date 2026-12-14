@@ -7,6 +7,7 @@
   <title>Blackjack | JV</title>
   <meta name="description" content="A casual blackjack game. Win a hand to earn a coin.">
   <link rel="stylesheet" href="/style.css">
+  <script src="/background.js" defer></script>
   
   <link rel="stylesheet" href="/games/games.css">
   
@@ -19,6 +20,7 @@
   
 </head>
 <body class="post-page game-page">
+  <canvas class="shader-background" aria-hidden="true"></canvas>
   <header class="site-header">
     <div class="container header-inner">
       <a class="home-link" href="/">Home</a>
@@ -28,10 +30,6 @@
   <a class="section-link" href="/games/">Games</a>
   
   
-  <div class="blob"></div>
-  <div class="blob"></div>
-  <div class="blob"></div>
-
   <div class="container game-container">
     <main class="blackjack-game">
     <div class="game-toolbar">
